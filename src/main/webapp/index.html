@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-brand">Student Management System</div>
+        <ul class="nav-links">
+            <li><a href="#register">Register</a></li>
+            <li><a href="#records">Records</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>Student Management System</h1>
+
+        <section id="register" class="card">
+            <h2>Student Registration</h2>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Student Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter email address" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age" placeholder="Enter age" min="16" max="100" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="course">Course</label>
+                    <select id="course" name="course" required>
+                        <option value="" disabled selected>Select a course</option>
+                        <option value="Computer Science">Computer Science</option>
+                        <option value="Cloud & DevOps">Cloud &amp; DevOps</option>
+                        <option value="Full Stack Java">Full Stack Java</option>
+                        <option value="Data Science">Data Science</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn">Add Student</button>
+            </form>
+        </section>
+
+        <section id="records" class="card">
+            <h2>Student Records</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Student Name</th>
+                        <th>Email</th>
+                        <th>Age</th>
+                        <th>Course</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Aarav Sharma</td>
+                        <td>aarav.sharma@example.com</td>
+                        <td>21</td>
+                        <td>Cloud &amp; DevOps</td>
+                    </tr>
+                    <tr>
+                        <td>Priya Patel</td>
+                        <td>priya.patel@example.com</td>
+                        <td>22</td>
+                        <td>Full Stack Java</td>
+                    </tr>
+                    <tr>
+                        <td>Rohan Verma</td>
+                        <td>rohan.verma@example.com</td>
+                        <td>20</td>
+                        <td>Computer Science</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+
+</body>
+</html>
